@@ -12,6 +12,11 @@
         "title": "FET_JFET_MOSFET 教學動畫",
         "description": "透過動畫、特性曲線與虛擬電表理解 JFET、MOSFET，並練習辨識接腳。",
         "url": "https://yuyu881.github.io/FET_JFET_MOSFET/"
+      },
+      {
+        "title": "基礎焊接講義",
+        "description": "六節課基礎焊接練習，搭配逐步圖片、區域標示與實拍對照，並提供原版離線教材下載。",
+        "url": "https://yuyu881.github.io/basic-soldering/"
       }
     ]
   }
